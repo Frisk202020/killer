@@ -4,6 +4,7 @@ import { eq, lt } from "drizzle-orm";
 import { cookies } from "next/headers";
 
 export interface User {
+    name: string,
     account_id: number,
     player_id: number|null,
     admin: boolean
@@ -20,6 +21,7 @@ export async function authenticate(): Promise<User|null> {
     if (data === undefined) return null;
 
     return {
+        name: data.accounts.name,
         account_id: data.accounts.id,
         player_id: data.accounts.player_id,
         admin: data.accounts.admin === true

@@ -1,7 +1,7 @@
 #main-home {
     height: calc(100vh - 20vw);
-    padding: 2vh;
     overflow-y: scroll;
+    padding-top: 2vh;
 }
 
 #main-form {

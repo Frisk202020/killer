@@ -79,12 +79,6 @@ a {
   }
 }
 
-.main {
-  display: flex;
-  align-items: center;
-  flex-direction: column;
-}
-
 button {
   padding: 2vw;
   color: var(--color);
@@ -121,4 +115,10 @@ input[type="text"] {
 
 p {
   text-align: center;
+}
+
+.center-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }

@@ -185,7 +185,7 @@ export function Content({ player, team, opponents } : {
         </div>
     });
 
-    return <div className="main" id="main-home">
+    return <div className="center-column" id="main-home">
         <TextBox content={error} setter={setError}></TextBox>
         <ObjectInFront object={formArena} enabled={opponentArena !== ""}></ObjectInFront>
         <ObjectInFront object={formKill} enabled={opponentKill !== null}></ObjectInFront>

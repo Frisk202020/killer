@@ -84,7 +84,7 @@ export function faction_colors(faction: Faction, dark: boolean): RootProperties 
                 "color-disabled": "#ffffff"
             } : {
                 "background-primary": "#3cf7f7",
-                "background-secondary": "#96ffff",
+                "background-secondary": "#c2f8f8",
                 "background-objects": "#85fffb",
                 color: "#01045a",
                 "background-disabled": "#ffffff",

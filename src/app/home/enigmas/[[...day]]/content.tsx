@@ -23,7 +23,7 @@ export default function Content({
     const [cannotSubmit, disableSubmit] = useState(true);
     const [solved, setSolved] = useState(enigmaSolved);
 
-    return <div className="main" style={{padding: "5vh"}}>
+    return <div className="main" style={{paddingTop: "2vh"}}>
         <TextBox content={text} setter={setText} type={BoxType.Info}></TextBox>
         <TextBox content={warn} setter={setWarn} type={BoxType.Warn}></TextBox>
         <TextBox content={error} setter={setError}></TextBox>
@@ -39,7 +39,7 @@ export default function Content({
             flexDirection: "column",
             alignItems: "center",
         }}>
-            <form className="main" onSubmit={(event) => {
+            <form className="center-column" onSubmit={(event) => {
                 event.preventDefault();
 
                 const data = new FormData(event.currentTarget);
@@ -111,7 +111,9 @@ export default function Content({
             bottom: NAV_HEIGHT,
             display: "flex",
             justifyContent: "space-around",
-            marginBottom: "3vh"
+            marginBottom: "3vh",
+            marginLeft: "5vw",
+            marginRight: "5vw"
         }} id="enigma-nav">
             <IconButton 
                 text="Énigme précédente" icon="arrow_left_alt" 
